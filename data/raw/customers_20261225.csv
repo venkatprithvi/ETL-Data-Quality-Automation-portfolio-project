@@ -1,0 +1,13 @@
+customer_id,full_name,email,phone,city,state,loyalty_tier,is_active,signup_date,updated_at
+CUST-0002,Priya Nair,priya.nair@example.com,9848010002,Bengaluru,Karnataka,GOLD,True,2026-02-14,2026-12-25T09:00:00
+CUST-0005,Suresh Reddy,suresh.reddy.new@example.com,9848099905,Hyderabad,Telangana,SILVER,True,2026-04-11,2026-12-25T09:00:00
+CUST-0009,Ananya Rao,ananya.rao@example.com,9848010009,Hyderabad,Telangana,SILVER,True,2026-06-25,2026-12-25T09:00:00
+CUST-0014,Pradeep Varma,pradeep.varma@example.com,9848010014,Rajahmundry,Andhra Pradesh,SILVER,False,2026-10-02,2026-12-25T09:00:00
+CUST-0012,Karthik Subramanian,karthik.subramanian@example.com,9848010012,Madurai,Tamil Nadu,SILVER,True,2026-08-18,2026-12-25T09:00:00
+CUST-0016,Deepika Joshi,deepika.joshi@example.com,9848010016,Jaipur,Rajasthan,BRONZE,True,2026-12-25,2026-12-25T09:00:00
+CUST-0017,Arjun Kulkarni,arjun.kulkarni@example.com,9848010017,Nagpur,Maharashtra,SILVER,True,2026-12-25,2026-12-25T09:00:00
+CUST-0018,Meera Krishnan,meera.krishnan@example.com,9848010018,Thiruvananthapuram,Kerala,GOLD,True,2026-12-25,2026-12-25T09:00:00
+CUST-0019,Rohan Deshmukh,,9848010019,Indore,Madhya Pradesh,BRONZE,True,2026-12-25,2026-12-25T09:00:00
+CUST-0020,Neha Gupta,neha.gupta@example.com,9848010020,Noida,Uttar Pradesh,SILVER,True,2026-12-25,2026-12-25T09:00:00
+CUST-0016,Deepika Joshi,deepika.joshi@example.com,9848010016,Jaipur,Rajasthan,BRONZE,True,2026-12-25,2026-12-25T09:00:00
+CUST-0017,Arjun Kulkarni,arjun.kulkarni@example.com,9848010017,Nagpur,Maharashtra,SILVER,True,2026-12-25,2026-12-25T11:30:00

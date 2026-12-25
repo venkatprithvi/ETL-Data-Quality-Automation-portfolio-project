@@ -1,0 +1,15 @@
+product_sk,product_id,product_name,category,unit_price,stock_qty,is_active,record_hash,effective_start_date,effective_end_date,is_current
+1,PROD-0001,Wireless Earbuds Pro,Electronics,1499.0,120,True,7fd3c6846e54,2026-12-24,2026-12-24,False
+11,PROD-0001,Wireless Earbuds Pro,Electronics,1699.0,105,True,5c6c8fbcdee0,2026-12-25,9999-12-31,True
+2,PROD-0002,USB-C Fast Charger 65W,Electronics,899.0,200,True,ac7259f9aa0a,2026-12-24,9999-12-31,True
+3,PROD-0003,Stainless Steel Flask,Home & Kitchen,649.0,180,True,eefb77894e5c,2026-12-24,9999-12-31,True
+4,PROD-0004,Non-Stick Frying Pan,Home & Kitchen,899.0,95,True,938c4af7a06c,2026-12-24,2026-12-24,False
+12,PROD-0004,Non-Stick Frying Pan,Cookware,799.0,80,True,bb2511cd580f,2026-12-25,9999-12-31,True
+5,PROD-0005,Cotton Formal Shirt,Apparel,1299.0,150,True,cac4c76d70e0,2026-12-24,9999-12-31,True
+6,PROD-0006,Running Track Pants,Apparel,999.0,140,True,bf11e9183864,2026-12-24,9999-12-31,True
+7,PROD-0007,Yoga Mat 6mm,Fitness,749.0,110,True,3664df9de959,2026-12-24,9999-12-31,True
+8,PROD-0008,Adjustable Dumbbell Set,Fitness,2499.0,60,True,c7183371e54d,2026-12-24,9999-12-31,True
+9,PROD-0009,SQL Mastery Handbook,Books,550.0,250,True,6b7f73ae82e1,2026-12-24,9999-12-31,True
+10,PROD-0010,Data Engineering Guide,Books,799.0,220,True,ed0bff3de16b,2026-12-24,9999-12-31,True
+13,PROD-0011,Bluetooth Soundbar,Electronics,4999.0,45,True,8ceaa178c574,2026-12-25,9999-12-31,True
+14,PROD-0012,Mechanical Keyboard,Electronics,3299.0,70,True,5b4df55be0e1,2026-12-25,9999-12-31,True

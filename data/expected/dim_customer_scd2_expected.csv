@@ -1,0 +1,24 @@
+customer_sk,customer_id,full_name,email,phone,city,state,loyalty_tier,is_active,signup_date,record_hash,effective_start_date,effective_end_date,is_current
+1,CUST-0001,Ramesh Naidu,ramesh.naidu@example.com,9848010001,Visakhapatnam,Andhra Pradesh,GOLD,True,2026-01-10,19981885a3a4,2026-12-24,9999-12-31,True
+2,CUST-0002,Priya Nair,priya.nair@example.com,9848010002,Kochi,Kerala,SILVER,True,2026-02-14,589f86d131fb,2026-12-24,2026-12-24,False
+16,CUST-0002,Priya Nair,priya.nair@example.com,9848010002,Bengaluru,Karnataka,GOLD,True,2026-02-14,51029ddea386,2026-12-25,9999-12-31,True
+3,CUST-0003,Vikram Sharma,vikram.sharma@example.com,9848010003,Pune,Maharashtra,BRONZE,True,2026-03-05,75ca6a416c99,2026-12-24,9999-12-31,True
+4,CUST-0004,Lakshmi Prasad,lakshmi.prasad@example.com,9848010004,Guntur,Andhra Pradesh,GOLD,True,2026-03-22,fbc431cadae4,2026-12-24,9999-12-31,True
+5,CUST-0005,Suresh Reddy,suresh.reddy@example.com,9848010005,Vijayawada,Andhra Pradesh,SILVER,True,2026-04-11,003fab48cabb,2026-12-24,2026-12-24,False
+17,CUST-0005,Suresh Reddy,suresh.reddy.new@example.com,9848099905,Hyderabad,Telangana,SILVER,True,2026-04-11,dfa346b6a14c,2026-12-25,9999-12-31,True
+6,CUST-0006,Divya Menon,divya.menon@example.com,9848010006,Thrissur,Kerala,BRONZE,True,2026-05-03,3fb2595310e0,2026-12-24,9999-12-31,True
+7,CUST-0007,Aravind Kumar,aravind.kumar@example.com,9848010007,Chennai,Tamil Nadu,PLATINUM,True,2026-05-19,50c4fc7e6984,2026-12-24,9999-12-31,True
+8,CUST-0008,Swathi Verma,swathi.verma@example.com,9848010008,Mumbai,Maharashtra,GOLD,True,2026-06-08,99b8662b4e47,2026-12-24,9999-12-31,True
+9,CUST-0009,Ananya Rao,ananya.rao@example.com,9848010009,Hyderabad,Telangana,BRONZE,True,2026-06-25,47c9aaabb25d,2026-12-24,2026-12-24,False
+18,CUST-0009,Ananya Rao,ananya.rao@example.com,9848010009,Hyderabad,Telangana,SILVER,True,2026-06-25,8464d681b08d,2026-12-25,9999-12-31,True
+10,CUST-0010,Manoj Patel,manoj.patel@example.com,9848010010,Ahmedabad,Gujarat,SILVER,True,2026-07-12,8b40fe3b9d57,2026-12-24,9999-12-31,True
+11,CUST-0011,Kavya Iyer,kavya.iyer@example.com,9848010011,Coimbatore,Tamil Nadu,GOLD,True,2026-08-01,4736b0178f36,2026-12-24,9999-12-31,True
+12,CUST-0012,Karthik Subramanian,karthik.subramanian@example.com,9848010012,Madurai,Tamil Nadu,SILVER,True,2026-08-18,0ed2cee4c22c,2026-12-24,9999-12-31,True
+13,CUST-0013,Sneha Chatterjee,sneha.chatterjee@example.com,9848010013,Kolkata,West Bengal,BRONZE,True,2026-09-09,61e1e71bacec,2026-12-24,9999-12-31,True
+14,CUST-0014,Pradeep Varma,pradeep.varma@example.com,9848010014,Rajahmundry,Andhra Pradesh,SILVER,True,2026-10-02,98dd7ea5a84b,2026-12-24,2026-12-24,False
+19,CUST-0014,Pradeep Varma,pradeep.varma@example.com,9848010014,Rajahmundry,Andhra Pradesh,SILVER,False,2026-10-02,ac81eb699a60,2026-12-25,9999-12-31,True
+15,CUST-0015,Bhavana Shetty,bhavana.shetty@example.com,9848010015,Mangaluru,Karnataka,GOLD,True,2026-11-15,61e7f3fc6330,2026-12-24,9999-12-31,True
+20,CUST-0016,Deepika Joshi,deepika.joshi@example.com,9848010016,Jaipur,Rajasthan,BRONZE,True,2026-12-25,552d0e0368a2,2026-12-25,9999-12-31,True
+21,CUST-0017,Arjun Kulkarni,arjun.kulkarni@example.com,9848010017,Nagpur,Maharashtra,SILVER,True,2026-12-25,8345dc2b2700,2026-12-25,9999-12-31,True
+22,CUST-0018,Meera Krishnan,meera.krishnan@example.com,9848010018,Thiruvananthapuram,Kerala,GOLD,True,2026-12-25,51ff4aef4f05,2026-12-25,9999-12-31,True
+23,CUST-0020,Neha Gupta,neha.gupta@example.com,9848010020,Noida,Uttar Pradesh,SILVER,True,2026-12-25,bd6132525a75,2026-12-25,9999-12-31,True
