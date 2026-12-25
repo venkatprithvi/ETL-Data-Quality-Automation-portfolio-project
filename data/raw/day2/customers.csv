@@ -1,0 +1,13 @@
+customer_id,full_name,email,phone,city,country,signup_date,is_active
+CUST-0051,Mary Gomez,chensley@example.com,6713596966,Smithmouth,India,2026-12-21,True
+CUST-0052,Julia Norris,christopher13@example.com,001-468-316-4535,New Williamstad,India,2026-12-22,True
+CUST-0053,Maria Hernandez,thomasjames@example.net,(712)777-9979,South Carlos,India,2026-12-22,True
+CUST-0054,Donald Brown,collinsshannon@example.org,(941)519-9867x980,Cassidyhaven,India,2026-12-21,True
+CUST-0055,Brian Nolan,,(703)777-8892,Paulmouth,India,2026-12-23,True
+CUST-0056,Mark Cook,cody64@example.com,001-692-851-9254x6291,Lisahaven,India,2026-12-21,True
+CUST-0057,Katie Smith,henry35@example.com,232.721.4188,New Nicholas,India,2026-12-21,True
+CUST-0058,Patricia Lamb,jenniferwilliams@example.com,+1-937-994-7383x47359,Kimberlyhaven,India,2026-12-23,True
+CUST-0059,Ruth Solis,moniquewilliams@example.com,(881)381-4124x782,Port Shannon,India,2026-12-22,True
+CUST-0060,Anthony Shaw,paulmiller@example.org,4519522047,Gilbertland,India,2026-12-21,True
+CUST-0051,Mary Gomez,chensley@example.com,6713596966,Smithmouth,India,2026-12-21,True
+CUST-0052,Julia Norris,christopher13@example.com,001-468-316-4535,New Williamstad,India,2026-12-22,True
